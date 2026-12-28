@@ -1,0 +1,10 @@
+com/lala/varun/employee_ms_prac/entity/Employee.class
+com/lala/varun/employee_ms_prac/dto/DepartmentDto.class
+com/lala/varun/employee_ms_prac/dto/EmployeeDto.class
+com/lala/varun/employee_ms_prac/dto/APIResponseDto.class
+com/lala/varun/employee_ms_prac/client/APIClient.class
+com/lala/varun/employee_ms_prac/controller/EmployeeController.class
+com/lala/varun/employee_ms_prac/repository/EmployeeRepository.class
+com/lala/varun/employee_ms_prac/EmployeeMsPracApplication.class
+com/lala/varun/employee_ms_prac/mapper/EmployeeMapper.class
+com/lala/varun/employee_ms_prac/service/EmployeeService.class

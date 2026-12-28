@@ -1,0 +1,10 @@
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/EmployeeMsPracApplication.java
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/client/APIClient.java
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/controller/EmployeeController.java
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/dto/APIResponseDto.java
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/dto/DepartmentDto.java
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/dto/EmployeeDto.java
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/entity/Employee.java
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/mapper/EmployeeMapper.java
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/repository/EmployeeRepository.java
+/Users/varunshrivastava/devhome/docker-emp-ms-1/src/main/java/com/lala/varun/employee_ms_prac/service/EmployeeService.java
